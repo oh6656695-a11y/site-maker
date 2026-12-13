@@ -1,0 +1,16 @@
+{
+  "name": "البغدادي — مولّد المواقع",
+  "short_name": "البغدادي",
+  "description": "اكتب فكرة موقعك بالعربي وطلع موقع كامل جاهز.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#f6faf7",
+  "theme_color": "#0b3d2e",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
